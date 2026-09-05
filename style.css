@@ -285,8 +285,54 @@ h2 {
 	padding: 120px 7%;
 }
 
+.bio-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 42px;
+}
+
+.bio-content {
+	flex: 1;
+}
+
+.bio-photo {
+	width: 220px;
+	height: 280px;
+	margin-top: 12px;
+	border: 6px solid var(--orange);
+	object-fit: cover;
+}
+
 .simple-page h1 {
 	max-width: 650px;
+}
+
+.simple-page h2 {
+	margin-top: 42px;
+	font-size: 2rem;
+}
+
+.skills-list {
+	max-width: 580px;
+	margin: 0 0 24px;
+	padding-left: 22px;
+	color: var(--muted);
+	font-size: 1.05rem;
+}
+
+.contact-list p,
+.social-list {
+	margin: 8px 0;
+}
+
+.contact-list a,
+.social-list a {
+	color: var(--plum);
+	font-weight: bold;
+}
+
+.social-list {
+	padding-left: 20px;
 }
 
 .simple-page > p:not(.section-label) {
@@ -401,6 +447,17 @@ h2 {
 
 	.intro-section {
 		display: block;
+	}
+
+	.bio-layout {
+		display: block;
+	}
+
+	.bio-photo {
+		width: 220px;
+		max-width: 100%;
+		height: auto;
+		margin-top: 36px;
 	}
 
 	.section-label {
