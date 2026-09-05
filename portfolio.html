@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Sebastian Orduno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Shared navigation makes it easy to move around the site. -->
+  <header class="site-header">
+    <a class="site-name" href="index.html">AM<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="bio.html">Bio</a>
+      <a class="nav-link active" href="portfolio.html">Portfolio</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="portfolio-page">
+    <section class="portfolio-intro">
+      <p class="section-label">My work</p>
+      <h1>Projects in progress.</h1>
+      <p>This collection includes the websites, images, and videos I create during my course.</p>
+      <a class="text-link" href="index.html">Back home <span aria-hidden="true">&#8592;</span></a>
+    </section>
+
+    <!-- The photo gallery displays the image projects from the portfolio folder. -->
+    <section class="gallery-section" aria-labelledby="photo-gallery-title">
+      <p class="section-label">01 / Photos</p>
+      <h2 id="photo-gallery-title">Photo gallery</h2>
+      <div class="photo-gallery">
+        <figure class="photo-card">
+          <img src="img/portfolio images/1 to 1 Image.jpg" alt="A design project displayed in a square format">
+          <figcaption>1 to 1 Image</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="img/portfolio images/Creative_Project_1.jpg" alt="Creative project one">
+          <figcaption>Creative Project 1</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="img/portfolio images/Creative_Project_2.jpg" alt="Creative project two">
+          <figcaption>Creative Project 2</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="img/portfolio images/Field of Depth.jpg" alt="A field of depth photography project">
+          <figcaption>Field of Depth</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- The video gallery uses built-in browser controls for simple playback. -->
+    <section class="gallery-section video-gallery-section" aria-labelledby="video-gallery-title">
+      <p class="section-label">02 / Videos</p>
+      <h2 id="video-gallery-title">Video gallery</h2>
+      <div class="video-gallery">
+        <figure class="video-card">
+          <video controls preload="metadata">
+            <source src="videos/Creative_Project_3_Final.mp4" type="video/mp4">
+            Your browser does not support the video element.
+          </video>
+          <figcaption>Creative Project 3</figcaption>
+        </figure>
+        <figure class="video-card">
+          <video controls preload="metadata">
+            <source src="videos/Final_Project_Commerical_GIT-315.mp4" type="video/mp4">
+            Your browser does not support the video element.
+          </video>
+          <figcaption>Final Project Commercial</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Sebastian Orduno</p>
+    <p>Made while learning the web.</p>
+  </footer>
+</body>
+</html>

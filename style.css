@@ -1,1 +1,412 @@
-/* Add you CSS here */
+/* These colors make the site feel warm, energetic, and focused. */
+:root {
+	--ink: #1d2633;
+	--cream: #fff5e9;
+	--coral: #ed684d;
+	--orange: #f6a04d;
+	--plum: #682f4b;
+	--muted: #706b70;
+}
+
+/* This keeps sizing predictable and removes the browser's default spacing. */
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	color: var(--ink);
+	background: var(--cream);
+	font-family: "Trebuchet MS", sans-serif;
+	line-height: 1.6;
+}
+
+a {
+	color: inherit;
+}
+
+.site-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px 7%;
+	background: var(--cream);
+}
+
+.site-name {
+	color: var(--plum);
+	font-family: Georgia, serif;
+	font-size: 1.6rem;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+.site-name span {
+	color: var(--coral);
+}
+
+.site-nav {
+	display: flex;
+	gap: 8px;
+}
+
+.nav-link {
+	padding: 8px 14px;
+	border-radius: 20px;
+	font-size: 0.9rem;
+	text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+	color: white;
+	background: var(--plum);
+}
+
+.hero {
+	position: relative;
+	display: flex;
+	min-height: 640px;
+	align-items: center;
+	justify-content: center;
+	padding: 70px 7%;
+	overflow: hidden;
+	color: white;
+	text-align: center;
+	background: linear-gradient(120deg, rgba(104, 47, 75, 0.92), rgba(237, 104, 77, 0.78)), url("img/hero-bg.jpg") center / cover;
+}
+
+.hero::after {
+	position: absolute;
+	right: -90px;
+	bottom: -140px;
+	width: 360px;
+	height: 360px;
+	border: 2px solid rgba(255, 245, 233, 0.35);
+	border-radius: 50%;
+	content: "";
+}
+
+.hero-content {
+	position: relative;
+	z-index: 1;
+	max-width: 720px;
+}
+
+.profile-frame {
+	width: 118px;
+	height: 118px;
+	margin: 0 auto 22px;
+	padding: 6px;
+	border: 2px solid var(--cream);
+	border-radius: 50%;
+	background: var(--orange);
+}
+
+.profile-image {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.eyebrow,
+.kicker,
+.section-label {
+	color: var(--orange);
+	font-size: 0.78rem;
+	font-weight: bold;
+	letter-spacing: 0.13em;
+	text-transform: uppercase;
+}
+
+.hero h1,
+h2 {
+	margin: 10px 0 18px;
+	font-family: Georgia, serif;
+	font-weight: normal;
+	line-height: 1.05;
+}
+
+.hero h1 {
+	font-size: clamp(3rem, 8vw, 6.5rem);
+}
+
+.hero h1 span {
+	color: #ffd18e;
+}
+
+.hero-text {
+	max-width: 520px;
+	margin: 0 auto 30px;
+	font-size: 1.08rem;
+}
+
+.primary-button,
+.outline-link {
+	display: inline-block;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+.primary-button {
+	padding: 14px 22px;
+	border-radius: 4px;
+	color: var(--ink);
+	background: var(--cream);
+}
+
+.primary-button:hover,
+.primary-button:focus {
+	background: #ffd18e;
+}
+
+.primary-button span,
+.text-link span,
+.outline-link span {
+	margin-left: 9px;
+}
+
+.scroll-note {
+	position: absolute;
+	bottom: 22px;
+	left: 7%;
+	margin: 0;
+	color: #ffe0bb;
+	font-size: 0.85rem;
+}
+
+.intro-section,
+.next-section {
+	padding: 110px 7%;
+}
+
+.intro-section {
+	display: flex;
+	gap: 12%;
+	background: var(--cream);
+}
+
+.section-label {
+	flex: 0 0 120px;
+	color: var(--coral);
+}
+
+.intro-content {
+	max-width: 690px;
+}
+
+.kicker {
+	margin-top: 0;
+	color: var(--coral);
+}
+
+h2 {
+	color: var(--plum);
+	font-size: clamp(2.3rem, 5vw, 4.4rem);
+}
+
+.intro-content p:not(.kicker) {
+	max-width: 580px;
+	color: var(--muted);
+	font-size: 1.1rem;
+}
+
+.text-link {
+	display: inline-block;
+	margin-top: 15px;
+	color: var(--plum);
+	font-weight: bold;
+	text-decoration: none;
+	border-bottom: 2px solid var(--orange);
+}
+
+.next-section {
+	background: linear-gradient(135deg, #fbd1a3, #f28b63);
+}
+
+.next-section h2 {
+	margin-top: 20px;
+}
+
+.link-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+}
+
+.outline-link {
+	min-width: 190px;
+	padding: 16px 20px;
+	border: 1px solid var(--plum);
+	border-radius: 4px;
+	color: var(--plum);
+}
+
+.outline-link:hover,
+.outline-link:focus {
+	color: var(--cream);
+	background: var(--plum);
+}
+
+.site-footer {
+	display: flex;
+	justify-content: space-between;
+	padding: 24px 7%;
+	color: var(--cream);
+	background: var(--plum);
+	font-size: 0.85rem;
+}
+
+.simple-page {
+	min-height: 620px;
+	max-width: 780px;
+	padding: 120px 7%;
+}
+
+.simple-page h1 {
+	max-width: 650px;
+}
+
+.simple-page > p:not(.section-label) {
+	max-width: 580px;
+	color: var(--muted);
+	font-size: 1.15rem;
+}
+
+.portfolio-page {
+	background: var(--cream);
+}
+
+.portfolio-intro,
+.gallery-section {
+	padding: 90px 7%;
+}
+
+.portfolio-intro {
+	min-height: 470px;
+}
+
+.portfolio-intro h1 {
+	max-width: 650px;
+	margin: 10px 0 18px;
+	color: var(--plum);
+	font-family: Georgia, serif;
+	font-size: clamp(3rem, 8vw, 6.5rem);
+	font-weight: normal;
+	line-height: 1.05;
+}
+
+.portfolio-intro > p:not(.section-label) {
+	max-width: 580px;
+	color: var(--muted);
+	font-size: 1.15rem;
+}
+
+.gallery-section {
+	background: #fffaf4;
+}
+
+.gallery-section h2 {
+	margin-top: 10px;
+}
+
+.photo-gallery,
+.video-gallery {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	margin-top: 34px;
+}
+
+.photo-card,
+.video-card {
+	margin: 0;
+	background: white;
+	box-shadow: 0 8px 24px rgba(104, 47, 75, 0.12);
+}
+
+.photo-card {
+	flex: 1 1 220px;
+}
+
+.photo-card img {
+	display: block;
+	width: 100%;
+	height: 230px;
+	object-fit: cover;
+}
+
+.photo-card figcaption,
+.video-card figcaption {
+	padding: 14px 16px;
+	color: var(--plum);
+	font-weight: bold;
+}
+
+.video-gallery-section {
+	background: linear-gradient(135deg, #fbd1a3, #f28b63);
+}
+
+.video-card {
+	flex: 1 1 420px;
+}
+
+.video-card video {
+	display: block;
+	width: 100%;
+	background: var(--ink);
+}
+
+@media (max-width: 650px) {
+	.site-header {
+		display: block;
+		text-align: center;
+	}
+
+	.site-nav {
+		justify-content: center;
+		margin-top: 14px;
+	}
+
+	.nav-link {
+		padding: 6px 8px;
+		font-size: 0.78rem;
+	}
+
+	.hero {
+		min-height: 600px;
+	}
+
+	.intro-section {
+		display: block;
+	}
+
+	.section-label {
+		margin-bottom: 32px;
+	}
+
+	.site-footer {
+		display: block;
+		text-align: center;
+	}
+
+	.portfolio-intro,
+	.gallery-section {
+		padding: 70px 7%;
+	}
+
+	.portfolio-intro {
+		min-height: 400px;
+	}
+
+	.photo-card img {
+		height: 210px;
+	}
+}
