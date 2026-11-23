@@ -379,7 +379,8 @@ h2 {
 }
 
 .photo-gallery,
-.video-gallery {
+.video-gallery,
+.website-gallery {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 24px;
@@ -387,7 +388,8 @@ h2 {
 }
 
 .photo-card,
-.video-card {
+.video-card,
+.website-card {
 	margin: 0;
 	background: white;
 	box-shadow: 0 8px 24px rgba(104, 47, 75, 0.12);
@@ -423,6 +425,53 @@ h2 {
 	display: block;
 	width: 100%;
 	background: var(--ink);
+}
+
+.website-gallery-section {
+	background: #fffaf4;
+}
+
+.website-card {
+	flex: 1 1 280px;
+}
+
+.website-preview {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 220px;
+	padding: 24px;
+	background: linear-gradient(135deg, #fbd1a3, #b6c8e5);
+	color: var(--plum);
+	text-align: center;
+	text-decoration: none;
+}
+
+.preview-label {
+	margin-bottom: 8px;
+	font-size: 0.8rem;
+	font-weight: bold;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+}
+
+.preview-title {
+	font-family: Georgia, serif;
+	font-size: 1.5rem;
+}
+
+.website-card figcaption {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 16px;
+	color: var(--plum);
+}
+
+.website-link {
+	color: var(--plum);
+	font-weight: bold;
 }
 
 @media (max-width: 650px) {
