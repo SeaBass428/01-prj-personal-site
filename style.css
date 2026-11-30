@@ -49,8 +49,13 @@ a {
 	color: var(--coral);
 }
 
+.menu-toggle {
+	display: none;
+}
+
 .site-nav {
 	display: flex;
+	flex-wrap: wrap;
 	gap: 8px;
 }
 
@@ -419,6 +424,7 @@ h2 {
 
 .video-card {
 	flex: 1 1 420px;
+	min-width: 0;
 }
 
 .video-card video {
@@ -462,6 +468,7 @@ h2 {
 
 .website-card figcaption {
 	display: flex;
+	flex-wrap: wrap;
 	align-items: center;
 	justify-content: space-between;
 	gap: 12px;
@@ -474,20 +481,92 @@ h2 {
 	font-weight: bold;
 }
 
+.website-status {
+	color: var(--muted);
+	font-size: 0.9rem;
+}
+
 @media (max-width: 650px) {
 	.site-header {
-		display: block;
-		text-align: center;
+		position: sticky;
+		top: 0;
+		z-index: 10;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		padding: 12px 7%;
+		box-shadow: 0 2px 8px rgba(104, 47, 75, 0.12);
+	}
+
+	.menu-toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 8px 12px;
+		border: 1px solid var(--plum);
+		border-radius: 4px;
+		color: var(--plum);
+		background: transparent;
+		font: inherit;
+		cursor: pointer;
+	}
+
+	.menu-icon {
+		position: relative;
+		width: 18px;
+		height: 2px;
+		background: currentColor;
+	}
+
+	.menu-icon::before,
+	.menu-icon::after {
+		position: absolute;
+		left: 0;
+		width: 18px;
+		height: 2px;
+		background: currentColor;
+		content: "";
+	}
+
+	.menu-icon::before {
+		top: -6px;
+	}
+
+	.menu-icon::after {
+		top: 6px;
+	}
+
+	.site-header.menu-open .menu-icon {
+		background: transparent;
+	}
+
+	.site-header.menu-open .menu-icon::before {
+		top: 0;
+		transform: rotate(45deg);
+	}
+
+	.site-header.menu-open .menu-icon::after {
+		top: 0;
+		transform: rotate(-45deg);
 	}
 
 	.site-nav {
+		display: none;
+		flex-basis: 100%;
 		justify-content: center;
 		margin-top: 14px;
 	}
 
+	.site-header.menu-open .site-nav {
+		display: flex;
+	}
+
 	.nav-link {
-		padding: 6px 8px;
-		font-size: 0.78rem;
+		flex: 1 1 calc(50% - 8px);
+		justify-content: center;
+		min-height: 48px;
+		padding: 10px 12px;
+		font-size: 0.9rem;
 	}
 
 	.hero {

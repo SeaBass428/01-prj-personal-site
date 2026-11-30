@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio | Sebastian Orduno</title>
   <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
 </head>
 <body>
   <!-- Shared navigation makes it easy to move around the site. -->
   <header class="site-header">
     <a class="site-name" href="index.html">SO<span>.</span></a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a class="nav-link" href="index.html"><img src="img/icons/home.svg" alt="" aria-hidden="true">Home</a>
       <a class="nav-link" href="bio.html"><img src="img/icons/book.svg" alt="" aria-hidden="true">Bio</a>
       <a class="nav-link active" href="portfolio.html"><img src="img/icons/photo-film.svg" alt="" aria-hidden="true">Portfolio</a>
@@ -71,7 +76,7 @@
       </div>
     </section>
 
-    <!-- The website gallery shows a preview and a link for each website. -->
+    <!-- The website gallery shows live websites and previews for future projects. -->
     <section class="gallery-section website-gallery-section" aria-labelledby="website-gallery-title">
       <p class="section-label">03 / Websites</p>
       <h2 id="website-gallery-title">Website gallery</h2>
@@ -104,6 +109,36 @@
           <figcaption>
             <strong>Website Project 3</strong>
             <a class="website-link" href="https://seabass428.github.io/07-nasa-space-explorer/" target="_blank" rel="noopener noreferrer">Visit website</a>
+          </figcaption>
+        </figure>
+        <figure class="website-card">
+          <div class="website-preview">
+            <span class="preview-label">Coming soon</span>
+            <span class="preview-title">Website Project 4</span>
+          </div>
+          <figcaption>
+            <strong>Website Project 4</strong>
+            <span class="website-status">In progress</span>
+          </figcaption>
+        </figure>
+        <figure class="website-card">
+          <div class="website-preview">
+            <span class="preview-label">Coming soon</span>
+            <span class="preview-title">Website Project 5</span>
+          </div>
+          <figcaption>
+            <strong>Website Project 5</strong>
+            <span class="website-status">In progress</span>
+          </figcaption>
+        </figure>
+        <figure class="website-card">
+          <div class="website-preview">
+            <span class="preview-label">Coming soon</span>
+            <span class="preview-title">Website Project 6</span>
+          </div>
+          <figcaption>
+            <strong>Website Project 6</strong>
+            <span class="website-status">In progress</span>
           </figcaption>
         </figure>
       </div>

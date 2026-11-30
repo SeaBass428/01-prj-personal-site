@@ -6,12 +6,17 @@
   <meta name="description" content="A student graphic designer portfolio.">
   <title>Sebastian Orduno | Graphic Designer</title>
   <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
 </head>
 <body>
   <!-- The header keeps the name and navigation at the top of the page. -->
   <header class="site-header">
     <a class="site-name" href="index.html">SO<span>.</span></a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a class="nav-link active" href="index.html"><img src="img/icons/home.svg" alt="" aria-hidden="true">Home</a>
       <a class="nav-link" href="bio.html"><img src="img/icons/book.svg" alt="" aria-hidden="true">Bio</a>
       <a class="nav-link" href="portfolio.html"><img src="img/icons/photo-film.svg" alt="" aria-hidden="true">Portfolio</a>
